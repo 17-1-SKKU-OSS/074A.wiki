@@ -12,7 +12,7 @@ egjs는 좋은 라이브러리들을 활용하여 모바일 웹에서 많이 사
 각 컴포넌트에 대한 간단한 설명은 아래와 같습니다.   
 
 
-###Components  
+### Components  
 
 +eg : eg에서 사용하는 base 유틸리티  
 +eg.Class : 객체 지향 스타일의 Class를 개발할 수 있도록 한다.  
@@ -22,7 +22,7 @@ eg.Flicking : 플리킹 인터랙션을 구현하는 컴포넌트
 eg.Visible : 요소가 뷰포트상에 위치해 있는지 확인하는 컴포넌트  
 eg.infiniteGrid : 카드 격자형 컨텐츠를 무한 배치하는 컴포넌트  
 
-### jQuery Extensions  
+## jQuery Extensions  
 
 ### methods  
 
