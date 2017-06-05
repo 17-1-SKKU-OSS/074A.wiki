@@ -12,8 +12,9 @@ egjs는 좋은 라이브러리들을 활용하여 모바일 웹에서 많이 사
 
 Components  
 
-eg : eg에서 사용하는 base 유틸리티
-eg.Class : 객체 지향 스타일의 Class를 개발할 수 있도록 한다.
+eg : eg에서 사용하는 base 유틸리티  
+
+eg.Class : 객체 지향 스타일의 Class를 개발할 수 있도록 한다.  
 eg.Component : 컴포넌트 개발에 필요한 공통적 기능을 가진 클래스
 eg.MovableCoord : 사용자 행동에 따른 좌표를 계산하는 컴포넌트
 eg.Flicking : 플리킹 인터랙션을 구현하는 컴포넌트
