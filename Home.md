@@ -28,16 +28,16 @@ egjs는 좋은 라이브러리들을 활용하여 모바일 웹에서 많이 사
 
 ### methods  
 
-persist : 히스토리 네비게이션시 데이터를 저장/복원할 수 있는 캐시 인터페이스 
-css : jQuery버전에서 자동으로 vendor prefix를 지원하지 않는 경우 prefix없이 사용하게 하는 확장기능 
-animate : jQuery animate 확장해 transform 및 3d 가속 지원  
+persist : 히스토리 네비게이션시 데이터를 저장/복원할 수 있는 캐시 인터페이스  
+css : jQuery버전에서 자동으로 vendor prefix를 지원하지 않는 경우 prefix없이 사용하게 하는 확장기능   
+animate : jQuery animate 확장해 transform 및 3d 가속 지원    
 
 ### events 
 
-rotate : 디바이스의 회전을 감지하는 이벤트 
-scrollend : 스크롤의 마지막 시점을 알려주는 이벤트 
+rotate : 디바이스의 회전을 감지하는 이벤트   
+scrollend : 스크롤의 마지막 시점을 알려주는 이벤트   
 
 ### interface
-flicking : eg.Flicking의 jQuery interface 지원 
-visible : eg.Visible의 jQuery interface 지원 
-infiniteGrid : eg.InfiniteGrid의 jQuery interface 지원 
+flicking : eg.Flicking의 jQuery interface 지원   
+visible : eg.Visible의 jQuery interface 지원   
+infiniteGrid : eg.InfiniteGrid의 jQuery interface 지원   
