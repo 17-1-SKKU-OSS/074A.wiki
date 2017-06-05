@@ -1,5 +1,5 @@
 Welcome to the 074A wiki!
-정적 홈페이지 <https://17-1-SKKU-OSS/074A.io/>
+정적 홈페이지 <https://17-1-skku-oss.github.io/074A/>
 
 # jQuery 기반의 egjs 라이브러리
 
